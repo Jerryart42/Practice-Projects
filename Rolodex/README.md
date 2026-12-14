@@ -10,3 +10,4 @@ __csv__ - is a precursor to many of the mainstream database table used today. Wh
 3. Enter the name, phone number, and email address in the command line prompt.
 4. After each entry, contact data is saved through your application to a CSV file on your computer
 Each contact has a full name, phone number and email address listed on their card. I decided to build a simple node command-line application so users can manually enter these three data values for each contact card
+
